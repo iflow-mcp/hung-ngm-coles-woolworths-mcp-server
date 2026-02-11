@@ -95,3 +95,8 @@ async def get_woolworths_products(query: str, limit: int = 10) -> str:
 if __name__ == "__main__":
     # Initialize and run the server
     mcp.run(transport="stdio")
+
+
+def main():
+    """Entry point for the MCP server when run as a package."""
+    mcp.run(transport="stdio")

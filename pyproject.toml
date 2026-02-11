@@ -1,7 +1,7 @@
 [project]
-name = "coles-woolies-mcp"
+name = "iflow-mcp_hung-ngm-coles-woolies-mcp"
 version = "0.1.0"
-description = "Add your description here"
+description = "MCP server for Coles and Woolworths product search"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
@@ -9,3 +9,16 @@ dependencies = [
     "python-dotenv>=1.1.0",
     "requests>=2.32.3",
 ]
+
+[project.scripts]
+coles-woolies-mcp = "main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["supermarkets", "."]
+
+[tool.hatch.build.targets.sdist]
+packages = ["supermarkets", "."]
